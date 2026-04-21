@@ -1,0 +1,23 @@
+1776726389273	geckodriver	INFO	Listening on 127.0.0.1:45015
+1776726389302	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... te" "--remote-debugging-port" "45061" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofilewyDAV4"
+[160603, Main Thread] WARNING: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class: 'glib warning', file /usr/src/debug/firefox/firefox-149.0.2/toolkit/xre/nsSigHandlers.cpp:201
+
+(firefox:160603): Gtk-WARNING **: 16:06:29.372: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class
+[Parent 160603, Main Thread] WARNING: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class: 'glib warning', file /usr/src/debug/firefox/firefox-149.0.2/toolkit/xre/nsSigHandlers.cpp:201
+
+(firefox:160603): Gtk-WARNING **: 16:06:29.456: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class
+[Parent 160603, Main Thread] WARNING: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class: 'glib warning', file /usr/src/debug/firefox/firefox-149.0.2/toolkit/xre/nsSigHandlers.cpp:201
+
+(firefox:160603): Gtk-WARNING **: 16:06:29.508: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class
+[Parent 160603, Main Thread] WARNING: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class: 'glib warning', file /usr/src/debug/firefox/firefox-149.0.2/toolkit/xre/nsSigHandlers.cpp:201
+
+(firefox:160603): Gtk-WARNING **: 16:06:29.530: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class
+1776726389786	Marionette	INFO	Marionette enabled
+1776726389911	Marionette	INFO	Listening on port 38293
+WebDriver BiDi listening on ws://127.0.0.1:45061
+Read port: 38293
+1776726390054	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+1776726405283	Marionette	INFO	Stopped listening on port 38293
+JavaScript error: resource://gre/modules/PrivateBrowsingUtils.sys.mjs, line 19: TypeError: can't access property "isChromeWindow", aWindow is null
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.

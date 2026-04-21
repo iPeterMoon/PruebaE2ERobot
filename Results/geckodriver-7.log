@@ -1,0 +1,33 @@
+1776732761701	geckodriver	INFO	Listening on 127.0.0.1:56543
+1776732761728	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... te" "--remote-debugging-port" "42921" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofilewb7CtT"
+[297745, Main Thread] WARNING: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class: 'glib warning', file /usr/src/debug/firefox/firefox-149.0.2/toolkit/xre/nsSigHandlers.cpp:201
+
+(firefox:297745): Gtk-WARNING **: 17:52:41.764: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class
+[Parent 297745, Main Thread] WARNING: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class: 'glib warning', file /usr/src/debug/firefox/firefox-149.0.2/toolkit/xre/nsSigHandlers.cpp:201
+
+(firefox:297745): Gtk-WARNING **: 17:52:41.814: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class
+[Parent 297745, Main Thread] WARNING: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class: 'glib warning', file /usr/src/debug/firefox/firefox-149.0.2/toolkit/xre/nsSigHandlers.cpp:201
+
+(firefox:297745): Gtk-WARNING **: 17:52:41.875: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class
+[Parent 297745, Main Thread] WARNING: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class: 'glib warning', file /usr/src/debug/firefox/firefox-149.0.2/toolkit/xre/nsSigHandlers.cpp:201
+
+(firefox:297745): Gtk-WARNING **: 17:52:41.900: Theme parsing error: gtk.css:6691:68: Invalid name of pseudo-class
+1776732762070	Marionette	INFO	Marionette enabled
+1776732762194	Marionette	INFO	Listening on port 34395
+WebDriver BiDi listening on ws://127.0.0.1:42921
+Read port: 34395
+1776732762274	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://www.demoblaze.com."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://www.demoblaze.com."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://www.demoblaze.com."
+JavaScript error: resource://gre/actors/PictureInPictureChild.sys.mjs, line 381: TypeError: can't access dead object
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://www.demoblaze.com."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://www.demoblaze.com."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://www.demoblaze.com."
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+JavaScript error: resource://gre/actors/FormHandlerChild.sys.mjs, line 103: InvalidStateError: JSWindowActorChild.document getter: Cannot access property 'document' after actor 'FormHandler' has been destroyed
+1776732779701	Marionette	INFO	Stopped listening on port 34395
+JavaScript error: resource://gre/modules/PrivateBrowsingUtils.sys.mjs, line 19: TypeError: can't access property "isChromeWindow", aWindow is null
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
